@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  background: #f3f6f4;
+  color: #18222f;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.container {
+  background: #9df4ce;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+  padding: 24px;
+  background: #ffffff;
+  border: 2px solid #18222f;
+  border-radius: 8px;
+}
+
+.app h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2f5d50;
+}
+
+.clock {
+  margin: 16px 0;
+  padding: 18px 12px;
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  background: #eef5f2;
+  color: #18222f;
+  border: 2px solid #2f5d50;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.actions button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 9px 10px;
+  background: #2f5d50;
+  color: #ffffff;
+  border: 2px solid #2f5d50;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions button:hover:not(:disabled) {
+  background: #23473d;
+  border-color: #23473d;
+}
+
+.actions button:disabled {
+  background: #d8e0dc;
+  border-color: #d8e0dc;
+  color: #6b7772;
+  cursor: default;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  color: #3b4a5e;
+}
+
+.lengths {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  border: 1px solid #d8e0dc;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.lengths label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 0;
+  min-width: 0;
+  color: #18222f;
+}
+
+.lengths input {
+  width: 100%;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 2px solid #9fb0a9;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #18222f;
+}
+
+.lengths input:focus {
+  outline: none;
+  border-color: #c85a32;
+}
